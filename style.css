@@ -1,0 +1,96 @@
+/* Modern Blue-Purple Gradient UI */
+body {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.cv-container {
+  max-width: 700px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 40px;
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.profile {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #764ba2;
+  box-shadow: 0 0 15px rgba(118, 75, 162, 0.4);
+}
+
+h1 {
+  margin: 15px 0 5px;
+  color: #4b0082;
+  font-size: 28px;
+}
+
+.title {
+  color: #555;
+  font-weight: 500;
+}
+
+section {
+  margin-top: 30px;
+}
+
+h2 {
+  color: #764ba2;
+  border-bottom: 2px solid #764ba2;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+.skills-list span {
+  display: inline-block;
+  background: #e8e3ff;
+  color: #4b0082;
+  padding: 8px 14px;
+  border-radius: 25px;
+  margin: 6px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.skills-list span:hover {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  transform: scale(1.05);
+}
+
+.btn {
+  display: inline-block;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  margin-top: 15px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(118, 75, 162, 0.4);
+}
